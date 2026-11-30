@@ -11,6 +11,7 @@ Portfólio pessoal de um estudante de Engenharia de Software, com foco em oportu
 
 ## Projetos selecionados
 
+- Krieger Uniformes: projeto pessoal em andamento, site em Astro para uma loja de uniformes de Foz do Iguaçu.
 - ParceiroAuto web: projeto em equipe com Spring Boot, Angular e PostgreSQL.
 - ParceiroAuto desktop: gestão financeira com Java Swing e JPA/Hibernate.
 - Wikimon: consumo da PokéAPI, comparação de atributos e favoritos locais.

@@ -86,6 +86,27 @@ filters.addEventListener('click', event => {
 });
 
 const details = {
+  "krieger": {
+    "id": "krieger",
+    "title": "Krieger Uniformes",
+    "category": "Projeto pessoal · Em andamento",
+    "label": "Projeto pessoal · Em andamento",
+    "tech": [
+      "Astro",
+      "TypeScript",
+      "Playwright"
+    ],
+    "repo": null,
+    "description": "Site de uma loja de uniformes de Foz do Iguaçu, com catálogo de 23 escolas e pedido de orçamento direto pelo WhatsApp.",
+    "features": [
+      "Catálogo por escola com páginas geradas a partir dos dados.",
+      "Dados da loja num único arquivo, usado por páginas, dados estruturados e testes.",
+      "SEO local com JSON-LD, sitemap e preparação para buscadores de IA.",
+      "Testes de SEO e de comportamento, e avaliação visual de 320 a 1440 px."
+    ],
+    "note": "Projeto pessoal, ainda não publicado. O código é privado. Desenvolvido com agentes de código e revisado com testes e leitura.",
+    "blueprint": "Astro ↔ SEO local ↔ WhatsApp"
+  },
   "parceiro": {
     "id": "parceiro",
     "title": "ParceiroAuto · Web",
@@ -160,7 +181,9 @@ if (typeof dialog.showModal === 'function') {
       document.querySelector('#dialog-note').textContent = project.note;
       const list = document.querySelector('#dialog-features');
       list.replaceChildren(...project.features.map(feature => { const item = document.createElement('li'); item.textContent = feature; return item; }));
-      document.querySelector('#dialog-link').href = `https://github.com/${project.repo}`;
+      const link = document.querySelector('#dialog-link');
+      link.hidden = !project.repo;
+      if (project.repo) link.href = `https://github.com/${project.repo}`;
       dialog.showModal(); document.body.classList.add('dialog-open');
     });
   });
